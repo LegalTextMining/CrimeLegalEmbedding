@@ -1,0 +1,884 @@
+2026-12-11 15:22:12,095 [INFO] Memuat LLM dan embedding model …
+2026-12-11 15:22:17,737 [INFO] Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2026-12-11 15:22:22,047 [INFO] Metrik aktif: ['faithfulness', 'answer_relevancy']
+2026-12-11 15:22:22,047 [INFO] answer_relevancy.strictness = 1
+2026-12-11 15:22:22,047 [INFO] Model siap.
+2026-12-11 15:22:22,066 [INFO] Dataset dimuat: 200 baris, 7 kolom
+2026-12-11 15:22:22,195 [INFO] Tidak ada checkpoint — mulai dari awal.
+2026-12-11 15:22:22,780 [INFO] Akan mengevaluasi 200 baris …
+2026-12-11 15:22:29,525 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:22:50,379 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:23:25,166 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:23:31,941 [INFO] [Row 0] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apa yang dimaksud perbuatan korupsi yang merugikan keuangan ' | faithfulness=1.000 | answer_relevancy=0.837
+2026-12-11 15:23:34,149 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:23:47,652 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:24:11,280 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:24:17,773 [INFO] [Row 1] ✓ 'Korupsi, Gratifikasi, Suap' | 'Bagaimana hukum penyalahgunaan jabatan untuk keuntungan prib' | faithfulness=1.000 | answer_relevancy=0.783
+2026-12-11 15:24:19,974 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:24:33,684 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:25:08,523 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:25:14,971 [INFO] [Row 2] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apa perbedaan hukuman antara pemberi dan penerima suap dalam' | faithfulness=1.000 | answer_relevancy=0.000
+2026-12-11 15:25:17,142 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:25:36,021 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:26:11,743 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:26:18,616 [INFO] [Row 3] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apakah pemberian hadiah kepada pejabat tanpa perjanjian lang' | faithfulness=1.000 | answer_relevancy=0.760
+2026-12-11 15:26:20,650 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:26:32,822 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:26:55,214 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:27:01,125 [INFO] [Row 4] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apa saja ancaman pidana bagi setiap orang yang secara melawa' | faithfulness=1.000 | answer_relevancy=0.739
+2026-12-11 15:27:02,858 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:27:13,141 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:27:32,115 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:27:38,670 [INFO] [Row 5] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apakah pidana mati dapat dijatuhkan dalam kasus tindak pidan' | faithfulness=1.000 | answer_relevancy=0.878
+2026-12-11 15:27:40,418 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:27:48,035 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:28:02,377 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:28:09,092 [INFO] [Row 6] ✓ 'Korupsi, Gratifikasi, Suap' | 'Seorang pejabat negara menyalahgunakan kewenangannya untuk m' | faithfulness=0.857 | answer_relevancy=0.755
+2026-12-11 15:28:11,008 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:28:24,053 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:28:46,783 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:28:53,834 [INFO] [Row 7] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apakah pelaku korupsi dapat bebas dari hukuman jika sudah me' | faithfulness=1.000 | answer_relevancy=0.859
+2026-12-11 15:28:55,656 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:29:02,669 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:29:17,196 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:29:24,013 [INFO] [Row 8] ✓ 'Korupsi, Gratifikasi, Suap' | 'Berapa ancaman pidana bagi pegawai negeri yang melakukan tin' | faithfulness=0.571 | answer_relevancy=0.000
+2026-12-11 15:29:26,131 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:29:44,131 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:30:14,618 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:30:21,518 [INFO] [Row 9] ✓ 'Korupsi, Gratifikasi, Suap' | 'Seseorang memberi hadiah kepada pegawai negeri dengan mengin' | faithfulness=1.000 | answer_relevancy=0.573
+2026-12-11 15:30:24,200 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:30:35,148 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:30:58,087 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:31:04,836 [INFO] [Row 10] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apakah korporasi dapat menjadi subjek tindak pidana korupsi ' | faithfulness=0.900 | answer_relevancy=0.788
+2026-12-11 15:31:07,271 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:31:22,399 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:31:49,200 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:31:56,341 [INFO] [Row 11] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apa yang dimaksud perbuatan korupsi yang merugikan keuangan ' | faithfulness=1.000 | answer_relevancy=0.799
+2026-12-11 15:31:57,843 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:32:11,097 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:32:32,784 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:32:39,798 [INFO] [Row 12] ✓ 'Korupsi, Gratifikasi, Suap' | 'Bagaimana hukum penyalahgunaan jabatan untuk keuntungan prib' | faithfulness=1.000 | answer_relevancy=0.812
+2026-12-11 15:32:41,437 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:32:55,172 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:33:25,117 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:33:32,046 [INFO] [Row 13] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apa perbedaan hukuman antara pemberi dan penerima suap dalam' | faithfulness=1.000 | answer_relevancy=0.000
+2026-12-11 15:33:33,622 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:33:52,879 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:34:27,855 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:34:34,923 [INFO] [Row 14] ✓ 'Korupsi, Gratifikasi, Suap' | 'Apakah pemberian hadiah kepada pejabat tanpa perjanjian lang' | faithfulness=1.000 | answer_relevancy=0.760
+2026-12-11 15:34:38,703 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:34:54,404 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:35:25,813 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:35:32,614 [INFO] [Row 15] ✓ 'Pembunuhan' | 'Berapa ancaman hukuman maksimal bagi seseorang yang membunuh' | faithfulness=1.000 | answer_relevancy=0.709
+2026-12-11 15:35:34,998 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:35:55,184 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:36:30,127 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:36:37,078 [INFO] [Row 16] ✓ 'Pembunuhan' | 'Kalau seseorang sudah merencanakan pembunuhan secara matang ' | faithfulness=1.000 | answer_relevancy=0.718
+2026-12-11 15:36:40,877 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:36:55,864 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:37:24,227 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:37:31,133 [INFO] [Row 17] ✓ 'Pembunuhan' | 'Berapa ancaman hukuman maksimal bagi seseorang yang membunuh' | faithfulness=1.000 | answer_relevancy=0.709
+2026-12-11 15:37:32,785 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:37:52,519 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:38:27,000 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:38:34,004 [INFO] [Row 18] ✓ 'Pembunuhan' | 'Kalau seseorang sudah merencanakan pembunuhan secara matang ' | faithfulness=1.000 | answer_relevancy=0.718
+2026-12-11 15:38:36,118 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:38:42,682 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:38:55,847 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:39:02,146 [INFO] [Row 19] ✓ 'Pembunuhan' | 'Bagaimana hukumannya jika seorang ibu membunuh bayinya yang ' | faithfulness=0.600 | answer_relevancy=0.801
+2026-12-11 15:39:04,583 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:39:19,914 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:39:51,710 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:40:22,326 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:40:53,221 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:41:10,178 [ERROR] Exception raised in Job[0]: TimeoutError()
+2026-12-11 15:41:11,218 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:41:18,003 [INFO] [Row 20] ✓ 'Pembunuhan' | 'Apakah seseorang tetap bisa dipenjara jika dia membunuh oran' | answer_relevancy=0.539
+2026-12-11 15:41:20,203 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:41:31,159 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:41:54,499 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:42:01,207 [INFO] [Row 21] ✓ 'Pembunuhan' | 'Jika saya memberikan obat atau alat kepada teman yang ingin ' | faithfulness=1.000 | answer_relevancy=0.551
+2026-12-11 15:42:03,446 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:42:20,755 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:42:51,463 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:42:57,398 [INFO] [Row 22] ✓ 'Pembunuhan' | 'Jika seseorang lalai saat merenovasi rumah sehingga menjatuh' | faithfulness=1.000 | answer_relevancy=0.539
+2026-12-11 15:42:59,554 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:43:13,411 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:43:39,846 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:43:46,844 [INFO] [Row 23] ✓ 'Pembunuhan' | 'Jika seorang arsitek atau kontraktor lalai dalam menghitung ' | faithfulness=1.000 | answer_relevancy=0.549
+2026-12-11 15:43:49,054 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:44:08,375 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:44:42,138 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:44:47,845 [INFO] [Row 24] ✓ 'Pembunuhan' | 'Apakah perempuan korban perkosaan yang melakukan aborsi kare' | faithfulness=0.929 | answer_relevancy=0.720
+2026-12-11 15:44:49,801 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:45:04,971 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:45:37,502 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:45:44,292 [INFO] [Row 25] ✓ 'Pembunuhan' | 'Berapa ancaman penjara bagi orang yang melakukan aborsi terh' | faithfulness=1.000 | answer_relevancy=0.695
+2026-12-11 15:45:46,795 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:45:59,326 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:46:24,934 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:46:31,775 [INFO] [Row 26] ✓ 'Pembunuhan' | 'Jika seorang bidan atau apoteker membantu melakukan aborsi i' | faithfulness=1.000 | answer_relevancy=0.803
+2026-12-11 15:46:33,792 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:46:45,261 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:04,548 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:10,243 [INFO] [Row 27] ✓ 'Pembunuhan' | 'Apa konsekuensi hukum bagi pihak yang sengaja melakukan pemb' | faithfulness=1.000 | answer_relevancy=0.674
+2026-12-11 15:47:11,964 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:21,828 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:38,497 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:45,362 [INFO] [Row 28] ✓ 'Pembunuhan' | 'Dalam situasi konflik bersenjata, jika ada kelompok yang mem' | faithfulness=1.000 | answer_relevancy=0.673
+2026-12-11 15:47:47,699 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:47:58,553 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:48:17,844 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:48:24,959 [INFO] [Row 29] ✓ 'Pembunuhan' | 'Jika saya terlibat dalam tawuran atau perkelahian massal yan' | faithfulness=1.000 | answer_relevancy=0.545
+2026-12-11 15:48:27,448 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:48:43,599 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:49:08,530 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:49:15,452 [INFO] [Row 30] ✓ 'Penganiayaan' | 'Apa saja ketentuan dan hukuman terkait penganiayaan hewan me' | faithfulness=0.889 | answer_relevancy=0.828
+2026-12-11 15:49:18,193 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:49:28,590 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:49:49,170 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:49:56,139 [INFO] [Row 31] ✓ 'Penganiayaan' | 'Apa saja kondisi yang menyebabkan pemberatan pidana dalam ti' | faithfulness=0.800 | answer_relevancy=0.759
+2026-12-11 15:49:58,553 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:50:11,228 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:50:32,494 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:50:39,477 [INFO] [Row 32] ✓ 'Penganiayaan' | 'Bagaimana aturan kepemilikan senjata tajam menurut KUHP?' | faithfulness=1.000 | answer_relevancy=0.740
+2026-12-11 15:50:41,565 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:50:50,160 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:51:06,046 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:51:12,943 [INFO] [Row 33] ✓ 'Penganiayaan' | 'Jika seseorang sudah merencanakan untuk menyakiti atau memuk' | faithfulness=1.000 | answer_relevancy=0.533
+2026-12-11 15:51:15,402 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:51:30,520 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:01,793 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:08,454 [INFO] [Row 34] ✓ 'Penganiayaan' | 'Bagaimana ketentuan hukum jika penganiayaan berat dilakukan ' | faithfulness=1.000 | answer_relevancy=0.611
+2026-12-11 15:52:10,503 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:17,686 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:31,368 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:38,194 [INFO] [Row 35] ✓ 'Penganiayaan' | 'Pak, saya mau tanya. Tetangga saya sering menyiksa kucing li' | faithfulness=0.000 | answer_relevancy=0.463
+2026-12-11 15:52:40,147 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:52:47,408 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:04,075 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:10,883 [INFO] [Row 36] ✓ 'Penganiayaan' | 'Kalau misalnya ada anak yang menyiramkan racun atau bahan be' | faithfulness=1.000 | answer_relevancy=0.700
+2026-12-11 15:53:13,096 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:24,165 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:41,252 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:48,316 [INFO] [Row 37] ✓ 'Penganiayaan' | 'Anak saya baru saja ditangkap polisi karena kedapatan membaw' | faithfulness=0.250 | answer_relevancy=0.252
+2026-12-11 15:53:50,356 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:53:58,260 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:54:12,685 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:54:19,586 [INFO] [Row 38] ✓ 'Penganiayaan' | 'Saya sebagai saksi melihat ada kelompok orang yang sudah jan' | faithfulness=0.000 | answer_relevancy=0.502
+2026-12-11 15:54:21,634 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:54:35,252 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:55:08,148 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:55:15,153 [INFO] [Row 39] ✓ 'Penganiayaan' | 'Jika pelaku sengaja mengincar korban untuk dilumpuhkan atau ' | faithfulness=0.938 | answer_relevancy=0.685
+2026-12-11 15:55:16,676 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:55:33,678 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:55:59,360 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:56:06,300 [INFO] [Row 40] ✓ 'Penganiayaan' | 'Apa saja ketentuan dan hukuman terkait penganiayaan hewan me' | faithfulness=1.000 | answer_relevancy=0.828
+2026-12-11 15:56:07,680 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:56:17,929 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:56:37,553 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:56:44,495 [INFO] [Row 41] ✓ 'Penganiayaan' | 'Apa saja kondisi yang menyebabkan pemberatan pidana dalam ti' | faithfulness=0.800 | answer_relevancy=0.759
+2026-12-11 15:56:45,863 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:56:58,394 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:57:18,706 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:57:25,545 [INFO] [Row 42] ✓ 'Penganiayaan' | 'Bagaimana aturan kepemilikan senjata tajam menurut KUHP?' | faithfulness=1.000 | answer_relevancy=0.740
+2026-12-11 15:57:27,046 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:57:35,464 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:57:51,187 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:57:58,207 [INFO] [Row 43] ✓ 'Penganiayaan' | 'Jika seseorang sudah merencanakan untuk menyakiti atau memuk' | faithfulness=1.000 | answer_relevancy=0.533
+2026-12-11 15:57:59,633 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:58:14,583 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:58:45,711 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:58:52,518 [INFO] [Row 44] ✓ 'Penganiayaan' | 'Bagaimana ketentuan hukum jika penganiayaan berat dilakukan ' | faithfulness=1.000 | answer_relevancy=0.611
+2026-12-11 15:58:54,807 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:59:07,767 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:59:36,779 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 15:59:43,552 [INFO] [Row 45] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Waktu demo kemarin, ada orang yang teriak-teriak menghina da' | faithfulness=1.000 | answer_relevancy=0.613
+2026-12-11 15:59:45,435 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:00:00,181 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:00:24,723 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:00:31,706 [INFO] [Row 46] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Beredar meme yang isinya menghina dan merendahkan Wakil Pres' | faithfulness=1.000 | answer_relevancy=0.327
+2026-12-11 16:00:33,587 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:00:42,005 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:03,064 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:09,608 [INFO] [Row 47] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Tetanggaku secara terang-terangan bilang ke warga sekitar ba' | faithfulness=1.000 | answer_relevancy=0.378
+2026-12-11 16:01:11,822 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:19,277 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:35,546 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:42,275 [INFO] [Row 48] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Apa yang dimaksud dengan fitnah menurut  UU KUHP dan apa bed' | faithfulness=0.000 | answer_relevancy=0.776
+2026-12-11 16:01:44,387 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:01:51,976 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:02:06,895 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:02:13,643 [INFO] [Row 49] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Caesar mengejek dan menghina rekan kerjanya langsung di depa' | faithfulness=0.571 | answer_relevancy=0.410
+2026-12-11 16:02:15,860 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:02:24,990 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:02:44,118 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:02:50,848 [INFO] [Row 50] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Saya lagi nonton konser musik di taman kota, tiba-tiba ada o' | faithfulness=0.900 | answer_relevancy=0.535
+2026-12-11 16:02:53,218 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:03:01,336 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:03:17,569 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:03:24,682 [INFO] [Row 51] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Kemarin malam ada orang yang menempelkan poster besar di pin' | faithfulness=1.000 | answer_relevancy=0.666
+2026-12-11 16:03:26,718 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:03:37,601 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:03:57,367 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:04:04,183 [INFO] [Row 52] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Saya dituduh melakukan tindak kekerasan di grup WhatsApp RT ' | faithfulness=1.000 | answer_relevancy=0.490
+2026-12-11 16:04:06,257 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:04:15,367 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:04:33,212 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:04:40,107 [INFO] [Row 53] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Seorang jurnalis menuduh seorang pejabat menerima suap dalam' | faithfulness=0.900 | answer_relevancy=0.555
+2026-12-11 16:04:42,161 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:04:50,727 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:05:06,712 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:05:13,588 [INFO] [Row 54] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Saya dikirimin pesan WhatsApp pribadi oleh mantan pacar yang' | faithfulness=0.667 | answer_relevancy=0.428
+2026-12-11 16:05:15,886 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:05:32,373 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:06:07,763 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:06:14,481 [INFO] [Row 55] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Waktu demo kemarin, ada orang yang teriak-teriak menghina da' | faithfulness=0.952 | answer_relevancy=0.545
+2026-12-11 16:06:15,901 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:06:29,877 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:06:52,044 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:06:59,043 [INFO] [Row 56] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Beredar meme yang isinya menghina dan merendahkan Wakil Pres' | faithfulness=1.000 | answer_relevancy=0.327
+2026-12-11 16:07:00,489 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:07:08,473 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:07:26,774 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:07:33,470 [INFO] [Row 57] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Tetanggaku secara terang-terangan bilang ke warga sekitar ba' | faithfulness=0.000 | answer_relevancy=0.378
+2026-12-11 16:07:34,882 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:07:42,221 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:07:57,184 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:08:04,168 [INFO] [Row 58] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Apa yang dimaksud dengan fitnah menurut  UU KUHP dan apa bed' | faithfulness=1.000 | answer_relevancy=0.776
+2026-12-11 16:08:05,655 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:08:13,649 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:08:28,659 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:08:35,457 [INFO] [Row 59] ✓ 'Penghinaan/Pencemaran Nama Baik' | 'Caesar mengejek dan menghina rekan kerjanya langsung di depa' | faithfulness=1.000 | answer_relevancy=0.410
+2026-12-11 16:08:37,658 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:08:52,043 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:09:21,806 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:09:28,756 [INFO] [Row 60] ✓ 'Penyalahgunaan Jabatan' | 'Apa hukuman bagi pejabat yang membiarkan tahanan melarikan d' | faithfulness=1.000 | answer_relevancy=0.842
+2026-12-11 16:09:30,900 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:09:42,454 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:10:03,795 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:10:10,755 [INFO] [Row 61] ✓ 'Penyalahgunaan Jabatan' | 'Apa konsekuensi hukum jika pejabat tidak melaporkan penahana' | faithfulness=1.000 | answer_relevancy=0.781
+2026-12-11 16:10:12,909 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:10:30,726 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:11:02,308 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:11:09,256 [INFO] [Row 62] ✓ 'Penyalahgunaan Jabatan' | 'Apakah pejabat lembaga pemasyarakatan boleh menolak perminta' | faithfulness=1.000 | answer_relevancy=0.816
+2026-12-11 16:11:11,207 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:11:21,731 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:11:40,313 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:11:47,010 [INFO] [Row 63] ✓ 'Penyalahgunaan Jabatan' | 'Apa sanksi bagi pejabat yang memasukkan orang ke tahanan tan' | faithfulness=1.000 | answer_relevancy=0.680
+2026-12-11 16:11:48,526 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:12:03,148 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:12:30,900 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:12:38,098 [INFO] [Row 64] ✓ 'Penyalahgunaan Jabatan' | 'Apa hukuman bagi pejabat yang membiarkan tahanan melarikan d' | faithfulness=1.000 | answer_relevancy=0.842
+2026-12-11 16:12:39,601 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:12:56,047 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:13:26,354 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:13:33,248 [INFO] [Row 65] ✓ 'Penyalahgunaan Jabatan' | 'Apa konsekuensi hukum jika pejabat tidak melaporkan penahana' | faithfulness=1.000 | answer_relevancy=0.781
+2026-12-11 16:13:34,577 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:13:52,121 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:14:24,009 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:14:30,990 [INFO] [Row 66] ✓ 'Penyalahgunaan Jabatan' | 'Apakah pejabat lembaga pemasyarakatan boleh menolak perminta' | faithfulness=1.000 | answer_relevancy=0.816
+2026-12-11 16:14:32,372 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:14:42,446 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:15:00,859 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:15:07,521 [INFO] [Row 67] ✓ 'Penyalahgunaan Jabatan' | 'Apa sanksi bagi pejabat yang memasukkan orang ke tahanan tan' | faithfulness=1.000 | answer_relevancy=0.680
+2026-12-11 16:15:09,634 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:15:27,602 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:16:00,580 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:16:07,308 [INFO] [Row 68] ✓ 'Penyalahgunaan Jabatan' | 'Apakah pejabat boleh menggeledah rumah tanpa prosedur hukum ' | faithfulness=1.000 | answer_relevancy=0.609
+2026-12-11 16:16:09,525 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:16:25,145 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:16:58,266 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:17:05,018 [INFO] [Row 69] ✓ 'Penyalahgunaan Jabatan' | 'Apa hukum jika pejabat menyalahgunakan akses terhadap surat ' | faithfulness=1.000 | answer_relevancy=0.731
+2026-12-11 16:17:07,310 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:17:18,012 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:17:38,470 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:17:45,314 [INFO] [Row 70] ✓ 'Penyalahgunaan Jabatan' | 'Apa hukuman bagi petugas yang merusak atau mengambil isi kir' | faithfulness=0.889 | answer_relevancy=0.740
+2026-12-11 16:17:47,655 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:18:07,623 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:18:45,580 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:18:52,432 [INFO] [Row 71] ✓ 'Penyalahgunaan Jabatan' | 'Apakah membantu pelanggaran distribusi surat juga bisa dipid' | faithfulness=0.938 | answer_relevancy=0.662
+2026-12-11 16:18:54,955 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:19:15,243 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:19:31,080 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:19:37,976 [INFO] [Row 72] ✓ 'Penyalahgunaan Jabatan' | 'Apa hukum bagi pejabat yang menikahkan seseorang padahal ia ' | faithfulness=1.000 | answer_relevancy=0.840
+2026-12-11 16:19:40,038 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:19:54,491 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:20:21,632 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:20:28,588 [INFO] [Row 73] ✓ 'Penyalahgunaan Jabatan' | 'Apakah pejabat dalam hal ini panitera pengganti boleh mengel' | faithfulness=1.000 | answer_relevancy=0.705
+2026-12-11 16:20:30,682 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:20:39,090 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:20:53,490 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:21:00,473 [INFO] [Row 74] ✓ 'Penyalahgunaan Jabatan' | 'Apa sanksi bagi mantan pejabat yang menahan dokumen dinas ta' | faithfulness=0.857 | answer_relevancy=0.828
+2026-12-11 16:21:02,453 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:21:12,111 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:21:32,609 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:21:39,343 [INFO] [Row 75] ✓ 'Penyebaran Konten Illegal' | 'Teman saya ketahuan jualan video porno lewat grup Telegram b' | faithfulness=1.000 | answer_relevancy=0.669
+2026-12-11 16:21:41,493 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:21:48,250 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:22:00,412 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:22:07,209 [INFO] [Row 76] ✓ 'Penyebaran Konten Illegal' | 'Mantan pacar saya menyebarkan video intim kita ke beberapa t' | faithfulness=1.000 | answer_relevancy=0.609
+2026-12-11 16:22:09,403 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:22:31,060 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:07,154 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:13,848 [INFO] [Row 77] ✓ 'Penyebaran Konten Illegal' | 'Saya secara sengaja merekam dan mengunggah video porno diri ' | faithfulness=0.900 | answer_relevancy=0.506
+2026-12-11 16:23:15,737 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:24,605 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:42,488 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:49,183 [INFO] [Row 78] ✓ 'Penyebaran Konten Illegal' | 'Saya nemu ada orang yang nyewain flashdisk berisi film-film ' | faithfulness=1.000 | answer_relevancy=0.345
+2026-12-11 16:23:50,989 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:23:59,815 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:24:17,248 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:24:24,002 [INFO] [Row 79] ✓ 'Penyebaran Konten Illegal' | 'Sebagai admin web, saya sengaja menyediakan ruang dan link u' | faithfulness=1.000 | answer_relevancy=0.671
+2026-12-11 16:24:26,238 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:24:39,164 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:25:01,502 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:25:08,370 [INFO] [Row 80] ✓ 'Penyebaran Konten Illegal' | 'Saya seorang dokter yang ingin menerbitkan buku edukasi anat' | faithfulness=1.000 | answer_relevancy=0.790
+2026-12-11 16:25:10,584 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:25:30,553 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:03,911 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:10,827 [INFO] [Row 81] ✓ 'Penyebaran Konten Illegal' | 'Kalau saya cuma ikut-ikutan forward link video mesum ke grup' | faithfulness=1.000 | answer_relevancy=0.314
+2026-12-11 16:26:13,019 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:22,636 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:41,532 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:48,259 [INFO] [Row 82] ✓ 'Penyebaran Konten Illegal' | 'Tetangga saya suka nonton film porno di teras rumah pakai pr' | faithfulness=0.778 | answer_relevancy=0.634
+2026-12-11 16:26:50,285 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:26:58,798 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:27:20,774 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:27:27,503 [INFO] [Row 83] ✓ 'Penyebaran Konten Illegal' | 'Saya bekerja di bea cukai dan menemukan seseorang menyelundu' | faithfulness=1.000 | answer_relevancy=0.664
+2026-12-11 16:27:29,388 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:27:36,946 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:27:54,658 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:01,371 [INFO] [Row 84] ✓ 'Penyebaran Konten Illegal' | 'Anak saya ditangkap polisi karena kedapatan sedang menyalin ' | faithfulness=1.000 | answer_relevancy=0.383
+2026-12-11 16:28:03,137 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:06,902 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:14,486 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:20,400 [INFO] [Row 85] ✓ 'Penyebaran Konten Illegal' | 'Berapa batas minimum dan maksimum hukuman penjara bagi orang' | faithfulness=0.000 | answer_relevancy=0.734
+2026-12-11 16:28:21,937 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:30,112 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:48,917 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:28:54,570 [INFO] [Row 86] ✓ 'Penyebaran Konten Illegal' | 'Seorang WNA mencoba membawa konten video porno buatan lokal ' | faithfulness=1.000 | answer_relevancy=0.718
+2026-12-11 16:28:56,466 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:29:08,155 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:29:35,252 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:29:41,460 [INFO] [Row 87] ✓ 'Penyebaran Konten Illegal' | 'Saya pernah ditawari paket video syur lewat DM Instagram, ta' | faithfulness=1.000 | answer_relevancy=0.563
+2026-12-11 16:29:44,635 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:29:53,674 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:30:13,939 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:30:19,608 [INFO] [Row 88] ✓ 'Penyebaran Konten Illegal' | 'Saya baru tahu kalau foto-foto intim saya tanpa izin dijadik' | faithfulness=0.500 | answer_relevancy=0.462
+2026-12-11 16:30:20,918 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:30:31,037 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:30:52,579 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:30:59,290 [INFO] [Row 89] ✓ 'Penyebaran Konten Illegal' | 'Teman saya ketahuan jualan video porno lewat grup Telegram b' | faithfulness=1.000 | answer_relevancy=0.669
+2026-12-11 16:31:01,576 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:31:11,792 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:31:32,480 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:31:39,396 [INFO] [Row 90] ✓ 'Produk Ilegal (Narkotika)' | 'Bagaimana hukuman kepemilikan narkotika berdasarkan jenis da' | faithfulness=1.000 | answer_relevancy=0.833
+2026-12-11 16:31:41,517 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:31:50,086 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:32:07,471 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:32:14,326 [INFO] [Row 91] ✓ 'Produk Ilegal (Narkotika)' | 'Apa hukuman bagi produksi atau distribusi narkotika dalam ju' | faithfulness=1.000 | answer_relevancy=0.754
+2026-12-11 16:32:16,451 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:32:29,162 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:32:53,610 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:33:00,259 [INFO] [Row 92] ✓ 'Produk Ilegal (Narkotika)' | 'Bagaimana dasar penentuan jenis narkotika dalam hukum pidana' | faithfulness=1.000 | answer_relevancy=0.892
+2026-12-11 16:33:02,045 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:33:11,866 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:33:25,758 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:33:51,864 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:34:07,119 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:34:31,476 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:34:31,476 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:34:31,476 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:34:31,476 [ERROR] Prompt n_l_i_statement_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:34:31,476 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:34:32,185 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:34:37,926 [INFO] [Row 93] ✓ 'Produk Ilegal (Narkotika)' | 'Adik saya baru saja ditangkap karena kedapatan menyimpan sab' | answer_relevancy=0.630
+2026-12-11 16:34:39,890 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:34:51,550 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:35:14,028 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:35:20,022 [INFO] [Row 94] ✓ 'Produk Ilegal (Narkotika)' | 'Tetangga saya ketahuan mengedarkan ganja seberat 2 kilogram.' | faithfulness=1.000 | answer_relevancy=0.526
+2026-12-11 16:35:21,894 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:35:33,940 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:35:59,196 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:04,911 [INFO] [Row 95] ✓ 'Produk Ilegal (Narkotika)' | 'Berapa ancaman hukuman bagi seseorang yang tanpa hak memilik' | faithfulness=1.000 | answer_relevancy=0.683
+2026-12-11 16:36:06,611 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:12,897 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:29,502 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:35,176 [INFO] [Row 96] ✓ 'Produk Ilegal (Narkotika)' | 'Seorang kurir ditangkap membawa Narkotika Golongan I bukan t' | faithfulness=0.167 | answer_relevancy=0.000
+2026-12-11 16:36:36,715 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:43,989 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:36:55,985 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:37:01,577 [INFO] [Row 97] ✓ 'Produk Ilegal (Narkotika)' | 'Apakah ada kemungkinan pidana mati untuk tindak pidana narko' | faithfulness=1.000 | answer_relevancy=0.000
+2026-12-11 16:37:03,224 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:37:15,012 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:37:37,112 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:37:59,535 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:38:23,875 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:38:38,679 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:38:38,679 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:38:38,680 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:38:38,681 [ERROR] Prompt n_l_i_statement_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:38:38,681 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:38:39,270 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:38:44,979 [INFO] [Row 98] ✓ 'Produk Ilegal (Narkotika)' | 'Seseorang menjual Narkotika Golongan I seberat 8 gram kepada' | answer_relevancy=0.769
+2026-12-11 16:38:46,718 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:38:58,237 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:39:23,621 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:39:29,231 [INFO] [Row 99] ✓ 'Produk Ilegal (Narkotika)' | 'Apa perbedaan hukuman antara penyalahguna Narkotika Golongan' | faithfulness=1.000 | answer_relevancy=0.737
+2026-12-11 16:39:31,141 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:39:49,219 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:40:21,708 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:40:28,616 [INFO] [Row 100] ✓ 'Produk Ilegal (Narkotika)' | 'Seorang pecandu Narkotika yang sudah cukup umur dapat dibukt' | faithfulness=1.000 | answer_relevancy=0.685
+2026-12-11 16:40:31,094 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:40:39,900 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:40:58,824 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:41:05,737 [INFO] [Row 101] ✓ 'Produk Ilegal (Narkotika)' | 'Apakah korporasi dapat dipidana dalam kasus tindak pidana na' | faithfulness=1.000 | answer_relevancy=0.678
+2026-12-11 16:41:07,148 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:41:17,429 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:41:37,220 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:41:43,978 [INFO] [Row 102] ✓ 'Produk Ilegal (Narkotika)' | 'Bagaimana hukuman kepemilikan narkotika berdasarkan jenis da' | faithfulness=1.000 | answer_relevancy=0.830
+2026-12-11 16:41:45,537 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:41:53,790 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:42:10,984 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:42:16,554 [INFO] [Row 103] ✓ 'Produk Ilegal (Narkotika)' | 'Apa hukuman bagi produksi atau distribusi narkotika dalam ju' | faithfulness=1.000 | answer_relevancy=0.754
+2026-12-11 16:42:17,713 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:42:29,963 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:42:53,490 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:42:59,064 [INFO] [Row 104] ✓ 'Produk Ilegal (Narkotika)' | 'Bagaimana dasar penentuan jenis narkotika dalam hukum pidana' | faithfulness=1.000 | answer_relevancy=0.892
+2026-12-11 16:43:01,332 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:43:14,998 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:44:20,844 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:44:27,879 [INFO] [Row 105] ✓ 'Bahan Berbahaya' | 'Apa akibat hukum jika seseorang dengan sengaja menjual atau ' | faithfulness=1.000 | answer_relevancy=0.712
+2026-12-11 16:44:30,084 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:44:50,067 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:45:19,225 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:45:26,503 [INFO] [Row 106] ✓ 'Bahan Berbahaya' | 'Bagaimana ancaman hukum jika seseorang karena kelalaian atau' | faithfulness=1.000 | answer_relevancy=0.788
+2026-12-11 16:45:29,077 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:45:51,083 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:46:19,850 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:46:25,479 [INFO] [Row 107] ✓ 'Bahan Berbahaya' | 'Apa hukuman menjual makanan atau minuman berbahaya bagi kese' | faithfulness=1.000 | answer_relevancy=0.675
+2026-12-11 16:46:27,421 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:46:40,920 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:47:07,743 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:47:14,766 [INFO] [Row 108] ✓ 'Bahan Berbahaya' | 'Bapak saya beli pestisida di toko tetapi tidak diberi tahu k' | faithfulness=1.000 | answer_relevancy=0.580
+2026-12-11 16:47:16,744 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:47:24,568 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:47:38,530 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:47:45,423 [INFO] [Row 109] ✓ 'Bahan Berbahaya' | 'Saya lihat ada online shop menjual cream wajah yang mengandu' | faithfulness=1.000 | answer_relevancy=0.526
+2026-12-11 16:47:47,560 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:48:01,438 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:48:31,946 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:48:37,628 [INFO] [Row 110] ✓ 'Bahan Berbahaya' | 'Kalau ada distributor yang nawarin zat kimia buat pengolahan' | faithfulness=0.857 | answer_relevancy=0.496
+2026-12-11 16:48:39,356 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:48:46,138 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:48:58,666 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:49:04,369 [INFO] [Row 111] ✓ 'Bahan Berbahaya' | 'Sebagai mahasiswa hukum, saya ingin bertanya terkait aset ba' | faithfulness=0.800 | answer_relevancy=0.000
+2026-12-11 16:49:06,189 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:49:27,379 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:49:45,666 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:49:51,439 [INFO] [Row 112] ✓ 'Bahan Berbahaya' | 'Karyawan gudang saya tanpa sengaja mengirimkan cairan pember' | faithfulness=0.875 | answer_relevancy=0.379
+2026-12-11 16:49:53,182 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:50:00,956 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:50:17,072 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:50:22,901 [INFO] [Row 113] ✓ 'Bahan Berbahaya' | 'Saya punya usaha warung makan dan tanpa sengaja beli minyak ' | faithfulness=1.000 | answer_relevancy=0.540
+2026-12-11 16:50:24,954 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:50:35,673 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:50:58,658 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:51:04,386 [INFO] [Row 114] ✓ 'Bahan Berbahaya' | 'Tetangga saya meninggal dunia setelah minum cairan pembersih' | faithfulness=0.923 | answer_relevancy=0.698
+2026-12-11 16:51:06,082 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:51:13,104 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:51:29,375 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:51:35,192 [INFO] [Row 115] ✓ 'Bahan Berbahaya' | 'Jika seseorang lupa memberi label peringatan pada bahan kimi' | faithfulness=1.000 | answer_relevancy=0.581
+2026-12-11 16:51:37,512 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:51:56,468 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:52:15,505 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:52:35,820 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:52:53,521 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:52:53,521 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:52:53,521 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:52:53,523 [ERROR] Prompt statement_generator_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:52:53,523 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:52:54,835 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:53:12,789 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:53:30,736 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:53:49,957 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:54:07,595 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:54:07,595 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:54:07,595 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:54:07,595 [ERROR] Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:54:07,595 [ERROR] Exception raised in Job[1]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:54:08,440 [INFO] [Row 116] ✓ 'Bahan Berbahaya' | 'Di pasar tradisional dekat rumah, ada pedagang yang kedapata' | 
+2026-12-11 16:54:10,483 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:54:28,213 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:54:52,510 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:54:58,564 [INFO] [Row 117] ✓ 'Bahan Berbahaya' | 'Saya menyewa jasa katering dan ternyata mereka menggunakan b' | faithfulness=1.000 | answer_relevancy=0.536
+2026-12-11 16:55:00,522 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:55:09,515 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:55:27,416 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:55:33,024 [INFO] [Row 118] ✓ 'Bahan Berbahaya' | 'Ada pedagang kaki lima yang kepergok menjual minuman yang te' | faithfulness=1.000 | answer_relevancy=0.762
+2026-12-11 16:55:34,992 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:55:46,162 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:56:11,921 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:56:17,852 [INFO] [Row 119] ✓ 'Bahan Berbahaya' | 'Saya seorang peternak ayam. Ada kompetitor saya yang dengan ' | faithfulness=1.000 | answer_relevancy=0.577
+2026-12-11 16:56:19,632 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:56:27,249 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:56:45,650 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:56:51,520 [INFO] [Row 120] ✓ 'Ujaran Kebencian' | 'Mumun membuat postingan di muka umum yang menyatakan perasaa' | faithfulness=1.000 | answer_relevancy=0.564
+2026-12-11 16:56:53,279 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:01,275 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:17,372 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:23,090 [INFO] [Row 121] ✓ 'Ujaran Kebencian' | 'Mumun menyebarluaskan postingan ujaran kebencian terhadap ke' | faithfulness=0.429 | answer_relevancy=0.587
+2026-12-11 16:57:24,816 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:30,120 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:41,922 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:57:47,679 [INFO] [Row 122] ✓ 'Ujaran Kebencian' | 'Ketika saya lewat di jalan saya tidak sengata melihat bu Hen' | faithfulness=0.333 | answer_relevancy=0.479
+2026-12-11 16:57:49,417 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:58:02,773 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:58:34,562 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:58:40,347 [INFO] [Row 123] ✓ 'Ujaran Kebencian' | 'Saya kemarin ngelihat di salah satu demo ada orator yang ngo' | faithfulness=0.696 | answer_relevancy=0.389
+2026-12-11 16:58:42,599 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:58:52,532 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:58:58,209 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:02,915 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:07,501 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:07,506 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:07,506 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:07,506 [ERROR] Prompt statement_generator_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:07,506 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:59:08,809 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:19,644 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:24,291 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:28,771 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:33,266 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:33,267 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:33,267 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:33,267 [ERROR] Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 16:59:33,269 [ERROR] Exception raised in Job[1]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 16:59:34,101 [INFO] [Row 124] ✓ 'Ujaran Kebencian' | 'Saya sempat bikin status di media sosial yang isinya hinaan ' | 
+2026-12-11 16:59:35,928 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 16:59:44,589 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:00:01,677 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:00:07,232 [INFO] [Row 125] ✓ 'Ujaran Kebencian' | 'Saya seorang perempuan yang sering mendapatkan ucapan kebenc' | faithfulness=1.000 | answer_relevancy=0.704
+2026-12-11 17:00:09,252 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:00:21,755 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:00:44,014 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:00:49,724 [INFO] [Row 126] ✓ 'Ujaran Kebencian' | 'Kalau ada yang menyebut rasa permusuhan kepada kelompok masy' | faithfulness=1.000 | answer_relevancy=0.559
+2026-12-11 17:00:51,433 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:01:04,967 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:01:33,264 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:01:38,944 [INFO] [Row 127] ✓ 'Ujaran Kebencian' | 'Toko kelontong saya dirusak massa setelah ada akun Facebook ' | faithfulness=0.857 | answer_relevancy=0.472
+2026-12-11 17:01:40,649 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:01:52,003 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:02:12,291 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:02:18,026 [INFO] [Row 128] ✓ 'Ujaran Kebencian' | 'Saya nggak sengaja forward pesan WhatsApp yang isinya ajakan' | faithfulness=0.778 | answer_relevancy=0.518
+2026-12-11 17:02:19,881 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:02:29,876 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:02:50,241 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:02:55,983 [INFO] [Row 129] ✓ 'Ujaran Kebencian' | 'Waktu lagi nonton live streaming, saya lihat si host nge-pos' | faithfulness=1.000 | answer_relevancy=0.702
+2026-12-11 17:02:57,987 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:03:03,396 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:03:13,771 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:03:19,550 [INFO] [Row 130] ✓ 'Ujaran Kebencian' | 'Apa bedanya Pasal 242 dan Pasal 243 (1) KUHP terkait ujaran ' | faithfulness=0.750 | answer_relevancy=0.572
+2026-12-11 17:03:21,542 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:03:41,733 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:04:19,950 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:04:25,625 [INFO] [Row 131] ✓ 'Ujaran Kebencian' | 'Saya lihat ada pengisi acara di sebuah panggung terbuka seca' | faithfulness=1.000 | answer_relevancy=0.467
+2026-12-11 17:04:27,787 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:04:41,899 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:05:06,433 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:05:12,116 [INFO] [Row 132] ✓ 'Ujaran Kebencian' | 'Saya sedang bikin konten debat publik dan saya sengaja bilan' | faithfulness=1.000 | answer_relevancy=0.659
+2026-12-11 17:05:13,910 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:05:24,512 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:05:50,401 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:06:17,240 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:06:44,092 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:07:05,482 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:07:05,482 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:07:05,482 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:07:05,482 [ERROR] Prompt n_l_i_statement_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:07:05,486 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 17:07:06,245 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:07:12,192 [INFO] [Row 133] ✓ 'Ujaran Kebencian' | 'Adik saya diajak sama tetangga untuk meninggalkan agamanya l' | answer_relevancy=0.598
+2026-12-11 17:07:14,005 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:07:29,665 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:07:58,908 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:08:04,597 [INFO] [Row 134] ✓ 'Ujaran Kebencian' | 'Berapa lama hukuman penjara maksimal buat orang yang terbukt' | faithfulness=1.000 | answer_relevancy=0.780
+2026-12-11 17:08:06,515 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:08:22,319 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:08:51,294 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:08:57,278 [INFO] [Row 135] ✓ 'Pencurian' | 'Apakah seorang istri bisa langsung melaporkan suaminya ke po' | faithfulness=1.000 | answer_relevancy=0.765
+2026-12-11 17:08:59,000 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:09:06,363 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:09:20,884 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:09:26,595 [INFO] [Row 136] ✓ 'Pencurian' | 'Apakah hukumannya akan lebih berat jika seseorang nekat menc' | faithfulness=1.000 | answer_relevancy=0.608
+2026-12-11 17:09:28,296 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:09:39,737 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:03,137 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:09,104 [INFO] [Row 137] ✓ 'Pencurian' | 'Apakah orang yang mengambil sandal kira-kira seharga 100 rib' | faithfulness=1.000 | answer_relevancy=0.785
+2026-12-11 17:10:10,909 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:17,427 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:29,669 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:35,323 [INFO] [Row 138] ✓ 'Pencurian' | 'Bagaimana hukuman bagi pencuri yang menggunakan kekerasan sa' | faithfulness=0.167 | answer_relevancy=0.715
+2026-12-11 17:10:38,110 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:10:48,145 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:11:11,623 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:11:17,180 [INFO] [Row 139] ✓ 'Pencurian' | 'Saya seorang suami. Istri saya diam-diam mengambil uang di d' | faithfulness=0.882 | answer_relevancy=0.564
+2026-12-11 17:11:19,119 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:11:29,271 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:11:50,303 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:11:56,092 [INFO] [Row 140] ✓ 'Pencurian' | 'Teman saya sering mengeluh karena suaminya sering mengambil ' | faithfulness=1.000 | answer_relevancy=0.616
+2026-12-11 17:11:57,908 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:02,912 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:13,181 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:18,959 [INFO] [Row 141] ✓ 'Pencurian' | 'Kalau ada orang yang nekat mencuri patung keramat di sebuah ' | faithfulness=0.000 | answer_relevancy=0.630
+2026-12-11 17:12:20,949 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:31,296 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:53,042 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:12:58,676 [INFO] [Row 142] ✓ 'Pencurian' | 'Sapi-sapi milik petani yang jadi satu-satunya sumber penghas' | faithfulness=1.000 | answer_relevancy=0.507
+2026-12-11 17:13:00,497 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:13:11,149 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:13:32,592 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:13:38,213 [INFO] [Row 143] ✓ 'Pencurian' | 'Rumah saya dibobol maling pada malam hari saat kami sedang t' | faithfulness=0.545 | answer_relevancy=0.581
+2026-12-11 17:13:40,285 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:13:54,977 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:14:28,059 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:14:33,798 [INFO] [Row 144] ✓ 'Pencurian' | 'Di daerah saya ada komplotan pencuri motor yang terorganisir' | faithfulness=1.000 | answer_relevancy=0.578
+2026-12-11 17:14:36,379 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:14:49,776 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:15:13,900 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:15:19,749 [INFO] [Row 145] ✓ 'Pencurian' | 'Tas kecil berisi charger HP dan buku catatan yang nilainya s' | faithfulness=1.000 | answer_relevancy=0.598
+2026-12-11 17:15:21,681 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:15:33,646 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:00,082 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:05,821 [INFO] [Row 146] ✓ 'Pencurian' | 'Helm saya yang harganya cuma 200 ribu rupiah raib dari motor' | faithfulness=1.000 | answer_relevancy=0.725
+2026-12-11 17:16:08,076 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:16,898 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:37,071 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:42,893 [INFO] [Row 147] ✓ 'Pencurian' | 'Kacamata hitam saya yang harganya sekitar 300 ribu rupiah hi' | faithfulness=0.900 | answer_relevancy=0.775
+2026-12-11 17:16:44,924 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:16:51,939 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:17:07,047 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:17:12,817 [INFO] [Row 148] ✓ 'Pencurian' | 'Seorang pencuri merampok toko emas dan saat melarikan diri m' | faithfulness=0.714 | answer_relevancy=0.564
+2026-12-11 17:17:14,645 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:17:25,738 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:17:45,532 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:17:51,223 [INFO] [Row 149] ✓ 'Pencurian' | 'Adik saya menjadi korban jambret di jalan. Adik saya mencoba' | faithfulness=1.000 | answer_relevancy=0.497
+2026-12-11 17:17:53,075 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:18:05,429 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:18:30,771 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:18:36,410 [INFO] [Row 150] ✓ 'Penipuan/Curang' | 'Kalau orang bohong soal kondisi kesehatannya pas ngajuin asu' | faithfulness=1.000 | answer_relevancy=0.708
+2026-12-11 17:18:38,301 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:18:46,742 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:05,857 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:11,559 [INFO] [Row 151] ✓ 'Penipuan/Curang' | 'Saya beli laptop online, udah deal spesifikasi tertentu, pas' | faithfulness=0.750 | answer_relevancy=0.720
+2026-12-11 17:19:13,355 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:19,563 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:30,906 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:36,686 [INFO] [Row 152] ✓ 'Penipuan/Curang' | 'Apa yang dimaksud dengan penipuan ringan menurut KUHP?' | faithfulness=0.200 | answer_relevancy=0.657
+2026-12-11 17:19:38,414 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:19:49,130 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:08,896 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:14,780 [INFO] [Row 153] ✓ 'Penipuan/Curang' | 'Ayah saya beli rumah lewat agen, ternyata agеnnya nutupin ca' | faithfulness=1.000 | answer_relevancy=0.345
+2026-12-11 17:20:16,612 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:23,015 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:36,717 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:42,463 [INFO] [Row 154] ✓ 'Penipuan/Curang' | 'Pak Bondan ketahuan sengaja bakar gudangnya sendiri karena l' | faithfulness=0.250 | answer_relevancy=0.333
+2026-12-11 17:20:44,512 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:20:55,732 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:21:16,275 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:21:21,986 [INFO] [Row 155] ✓ 'Penipuan/Curang' | 'Teman saya ngaku nggak punya riwayat penyakit jantung pas da' | faithfulness=1.000 | answer_relevancy=0.426
+2026-12-11 17:21:23,737 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:21:36,042 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:21:58,537 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:22:04,225 [INFO] [Row 156] ✓ 'Penipuan/Curang' | 'Saya punya ruko yang saya asuransikan sebagai bangunan koson' | faithfulness=1.000 | answer_relevancy=0.489
+2026-12-11 17:22:06,243 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:22:20,141 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:22:46,870 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:22:52,621 [INFO] [Row 157] ✓ 'Penipuan/Curang' | 'Saya pesan HP second yang diiklanin kondisi mulus dan origin' | faithfulness=1.000 | answer_relevancy=0.208
+2026-12-11 17:22:54,518 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:23:10,009 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:23:37,896 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:23:43,825 [INFO] [Row 158] ✓ 'Penipuan/Curang' | 'Saya pesan meja makan custom dari kayu jati solid lewat onli' | faithfulness=1.000 | answer_relevancy=0.518
+2026-12-11 17:23:45,749 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:23:56,723 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:24:17,885 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:24:24,102 [INFO] [Row 159] ✓ 'Penipuan/Curang' | 'Saya ketipu beli sepatu online senilai Rp600.000, ternyata y' | faithfulness=1.000 | answer_relevancy=0.482
+2026-12-11 17:24:25,951 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:24:32,759 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:24:47,362 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:24:53,167 [INFO] [Row 160] ✓ 'Penipuan/Curang' | 'Kakak saya ditipu sama penjual yang ngasih barang beda dari ' | faithfulness=0.875 | answer_relevancy=0.545
+2026-12-11 17:24:55,086 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:25:05,854 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:25:29,084 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:25:34,961 [INFO] [Row 161] ✓ 'Penipuan/Curang' | 'Saya beli mobil bekas, penjualnya bilang mobil nggak pernah ' | faithfulness=0.500 | answer_relevancy=0.000
+2026-12-11 17:25:36,913 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:25:45,464 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:05,556 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:11,265 [INFO] [Row 162] ✓ 'Penipuan/Curang' | 'Saya mau beli sebidang tanah. Pemiliknya nggak bilang kalau ' | faithfulness=1.000 | answer_relevancy=0.433
+2026-12-11 17:26:13,134 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:18,967 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:30,235 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:35,930 [INFO] [Row 163] ✓ 'Penipuan/Curang' | 'Pemilik restoran di kompleks ruko sengaja bikin korsleting l' | faithfulness=0.333 | answer_relevancy=0.425
+2026-12-11 17:26:37,775 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:26:45,479 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:03,109 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:09,103 [INFO] [Row 164] ✓ 'Penipuan/Curang' | 'Saya dari tim pengelola gedung. Kami curiga ada pengusaha ya' | faithfulness=1.000 | answer_relevancy=0.341
+2026-12-11 17:27:10,940 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:21,179 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:40,933 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:46,856 [INFO] [Row 165] ✓ 'Ancaman/Pemerasan' | 'Kalau ada orang yang memaksa orang lain melakukan tindakan a' | faithfulness=0.889 | answer_relevancy=0.521
+2026-12-11 17:27:48,469 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:27:55,114 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:28:08,517 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:28:14,278 [INFO] [Row 166] ✓ 'Ancaman/Pemerasan' | 'Jika seorang suami memaksa istrinya berhubungan badan dengan' | faithfulness=1.000 | answer_relevancy=0.640
+2026-12-11 17:28:15,863 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:28:23,293 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:28:39,510 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:28:45,247 [INFO] [Row 167] ✓ 'Ancaman/Pemerasan' | 'Jika mantan pacar memaksa saya untuk menikah padahal saya ti' | faithfulness=0.727 | answer_relevancy=0.000
+2026-12-11 17:28:47,014 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:29:02,348 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:29:25,969 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:29:31,664 [INFO] [Row 168] ✓ 'Ancaman/Pemerasan' | 'Ada orang mengirim surat ancaman untuk membakar rumah saya d' | faithfulness=1.000 | answer_relevancy=0.677
+2026-12-11 17:29:33,478 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:29:47,424 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:30:11,221 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:30:16,930 [INFO] [Row 169] ✓ 'Ancaman/Pemerasan' | 'Apa seseorang yang memalak atau memaksa orang lain menyerahk' | faithfulness=1.000 | answer_relevancy=0.696
+2026-12-11 17:30:20,473 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:30:29,478 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:30:47,358 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:30:53,133 [INFO] [Row 170] ✓ 'Ancaman/Pemerasan' | 'Seandainya ada orang mengancam akan membongkar rahasia saya ' | faithfulness=1.000 | answer_relevancy=0.353
+2026-12-11 17:30:55,076 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:31:06,752 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:31:37,764 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:31:43,502 [INFO] [Row 171] ✓ 'Ancaman/Pemerasan' | 'Saya dikenalkan seseorang lewat aplikasi kencan, tapi saat k' | faithfulness=0.917 | answer_relevancy=0.356
+2026-12-11 17:31:45,523 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:32:00,103 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:32:29,780 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:32:35,475 [INFO] [Row 172] ✓ 'Ancaman/Pemerasan' | 'Anak saya yang masih di bawah umur dipaksa oleh tetangga unt' | faithfulness=1.000 | answer_relevancy=0.529
+2026-12-11 17:32:37,524 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:32:50,479 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:33:18,461 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:33:24,270 [INFO] [Row 173] ✓ 'Ancaman/Pemerasan' | 'Kakak saya sering dipaksa berhubungan suami istri oleh suami' | faithfulness=1.000 | answer_relevancy=0.695
+2026-12-11 17:33:26,263 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:33:34,016 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:33:52,686 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:33:58,516 [INFO] [Row 174] ✓ 'Ancaman/Pemerasan' | 'Atasan saya di kantor memaksa saya menandatangani dokumen ya' | faithfulness=0.125 | answer_relevancy=0.760
+2026-12-11 17:34:00,289 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:04,986 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:16,680 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:22,518 [INFO] [Row 175] ✓ 'Ancaman/Pemerasan' | 'Teman lama saya meminta saya untuk menghibahkan sebidang tan' | faithfulness=0.167 | answer_relevancy=0.659
+2026-12-11 17:34:25,106 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:31,229 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:43,734 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:34:49,494 [INFO] [Row 176] ✓ 'Ancaman/Pemerasan' | 'Saya mendapat pesan WhatsApp dari nomor tidak dikenal yang m' | faithfulness=1.000 | answer_relevancy=0.554
+2026-12-11 17:34:51,354 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:02,152 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:25,413 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:31,380 [INFO] [Row 177] ✓ 'Ancaman/Pemerasan' | 'Saya dikirim surat berisi ancaman bahwa rumah toko saya akan' | faithfulness=0.944 | answer_relevancy=0.527
+2026-12-11 17:35:33,487 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:39,558 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:50,957 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:35:56,797 [INFO] [Row 178] ✓ 'Ancaman/Pemerasan' | 'Pedagang di pasar saya dikeroyok oleh sekelompok orang yang ' | faithfulness=0.800 | answer_relevancy=0.500
+2026-12-11 17:35:58,724 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:36:10,762 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:36:32,817 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:36:38,579 [INFO] [Row 179] ✓ 'Ancaman/Pemerasan' | 'Mantan rekan bisnis saya mengancam akan membongkar kecuranga' | faithfulness=0.900 | answer_relevancy=0.437
+2026-12-11 17:36:40,615 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:36:52,845 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:37:17,181 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:37:23,011 [INFO] [Row 180] ✓ 'Lainnya' | 'Apa perbedaan mendasar antara perbuatan yang disebut sebagai' | faithfulness=1.000 | answer_relevancy=0.764
+2026-12-11 17:37:24,859 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:37:37,103 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:38:01,704 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:38:07,500 [INFO] [Row 181] ✓ 'Lainnya' | 'Berapa lama ancaman hukuman bagi seseorang yang dengan senga' | faithfulness=1.000 | answer_relevancy=0.723
+2026-12-11 17:38:09,527 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:38:22,762 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:38:53,804 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:38:59,565 [INFO] [Row 182] ✓ 'Lainnya' | 'Apa saja perbuatan ceroboh di ruang publik yang dapat dipida' | faithfulness=1.000 | answer_relevancy=0.704
+2026-12-11 17:39:01,325 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:39:09,411 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:39:25,175 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:39:31,057 [INFO] [Row 183] ✓ 'Lainnya' | 'Apa saja jenis surat yang jika dipalsukan diancam dengan pid' | faithfulness=0.857 | answer_relevancy=0.761
+2026-12-11 17:39:32,737 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:39:40,548 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:39:59,082 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:40:04,706 [INFO] [Row 184] ✓ 'Lainnya' | 'Mas Amin meninggalkan istri dan anaknya yang sudah berumur 1' | faithfulness=0.917 | answer_relevancy=0.430
+2026-12-11 17:40:08,343 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:40:19,168 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:40:40,554 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:40:46,337 [INFO] [Row 185] ✓ 'Lainnya' | 'Mas Amin sengaja meninggalkan istri dan anaknya yang masih b' | faithfulness=0.800 | answer_relevancy=0.449
+2026-12-11 17:40:48,335 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:41:07,839 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:41:26,618 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:41:32,506 [INFO] [Row 186] ✓ 'Lainnya' | 'Jika ada anak kecil berumur 12 tahun melakukan kesalahan yan' | faithfulness=1.000 | answer_relevancy=0.792
+2026-12-11 17:41:34,499 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:41:46,038 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:42:07,867 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:42:13,690 [INFO] [Row 187] ✓ 'Lainnya' | 'Dalam hukum, cedera seperti apa saja yang sudah bisa dikateg' | faithfulness=1.000 | answer_relevancy=0.364
+2026-12-11 17:42:15,514 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:42:27,448 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:42:51,395 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:43:15,063 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:43:37,827 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:43:58,289 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:43:58,289 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:43:58,289 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:43:58,295 [ERROR] Prompt n_l_i_statement_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:43:58,295 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 17:43:59,114 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:44:05,069 [INFO] [Row 188] ✓ 'Lainnya' | 'Bagaimana hukumnya jika ada tetangga yang mengadakan acara h' | answer_relevancy=0.777
+2026-12-11 17:44:06,980 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:44:18,098 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:44:36,659 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:44:42,561 [INFO] [Row 189] ✓ 'Lainnya' | 'Apa ketentuan hukum jika seseorang karena kelalaiannya menye' | faithfulness=1.000 | answer_relevancy=0.803
+2026-12-11 17:44:44,467 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:44:54,370 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:45:13,248 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:45:19,023 [INFO] [Row 190] ✓ 'Lainnya' | 'Apa hukum memasang perangkap atau berburu tanpa izin di area' | faithfulness=0.875 | answer_relevancy=0.824
+2026-12-11 17:45:20,939 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:45:35,879 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:46:03,706 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:46:32,128 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:46:59,760 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:47:25,306 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:47:25,307 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:47:25,309 [ERROR] Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:47:25,309 [ERROR] Prompt n_l_i_statement_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-12-11 17:47:25,310 [ERROR] Exception raised in Job[0]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-12-11 17:47:26,320 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:47:32,268 [INFO] [Row 191] ✓ 'Lainnya' | 'Apa sanksi hukum bagi orang yang lalai menjaga anak hingga m' | answer_relevancy=0.716
+2026-12-11 17:47:34,183 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:47:44,316 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:48:04,071 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:48:09,698 [INFO] [Row 192] ✓ 'Lainnya' | 'Kepala desa memalsukan surat kontrak kerja untuk mengklaim t' | faithfulness=1.000 | answer_relevancy=0.584
+2026-12-11 17:48:11,652 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:48:25,591 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:48:55,001 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:49:00,705 [INFO] [Row 193] ✓ 'Lainnya' | 'Dokter mengeluarkan surat keterangan sehat palsu untuk pasie' | faithfulness=1.000 | answer_relevancy=0.726
+2026-12-11 17:49:02,561 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:49:13,785 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:49:31,755 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:49:37,643 [INFO] [Row 194] ✓ 'Lainnya' | 'Pak Kur meninggalkan anaknya yang baru berumur 3 tahun di de' | faithfulness=1.000 | answer_relevancy=0.516
+2026-12-11 17:49:39,617 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:49:57,294 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:50:27,674 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:50:33,620 [INFO] [Row 195] ✓ 'Lainnya' | 'Saya korban kecelakaan lalu lintas dan sekarang jari tangan ' | faithfulness=1.000 | answer_relevancy=0.738
+2026-12-11 17:50:35,475 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:50:49,196 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:51:16,981 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:51:22,659 [INFO] [Row 196] ✓ 'Lainnya' | 'Saya baru saja mengetahui bahwa karyawan di perusahaan saya ' | faithfulness=1.000 | answer_relevancy=0.784
+2026-12-11 17:51:24,706 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:51:45,871 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:52:22,940 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:52:28,642 [INFO] [Row 197] ✓ 'Lainnya' | 'Di RT kami ada warga yang suka membunyikan kentongan tengah ' | faithfulness=1.000 | answer_relevancy=0.567
+2026-12-11 17:52:30,691 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:52:45,368 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:53:12,044 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:53:17,765 [INFO] [Row 198] ✓ 'Lainnya' | 'Saya lupa mematikan kompor gas saat keluar rumah dan api men' | faithfulness=1.000 | answer_relevancy=0.338
+2026-12-11 17:53:19,858 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:53:27,241 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:53:44,630 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-11 17:53:50,446 [INFO] [Row 199] ✓ 'Lainnya' | 'Anak saya berusia 13 tahun ketahuan mengambil uang di warung' | faithfulness=1.000 | answer_relevancy=0.698
+2026-12-11 17:53:50,467 [INFO] Selesai: 200 sukses, 0 di-skip.
+2026-12-11 17:53:50,563 [INFO] Checkpoint disimpan (2 baris masih NaN).
