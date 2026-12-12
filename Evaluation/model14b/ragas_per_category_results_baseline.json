@@ -1,54 +1,54 @@
 {
   "Korupsi, Gratifikasi, Suap": {
-    "faithfulness": 0.9356,
-    "answer_relevancy": 0.6785
+    "faithfulness": 0.9463,
+    "answer_relevancy": 0.619
   },
   "Pembunuhan": {
-    "faithfulness": 0.7969,
-    "answer_relevancy": 0.5021
+    "faithfulness": 0.9278,
+    "answer_relevancy": 0.6944
   },
   "Penganiayaan": {
-    "faithfulness": 0.8591,
-    "answer_relevancy": 0.6406
+    "faithfulness": 0.7104,
+    "answer_relevancy": 0.6234
   },
   "Penghinaan/Pencemaran Nama Baik": {
-    "faithfulness": 0.8673,
-    "answer_relevancy": 0.5947
+    "faithfulness": 0.6643,
+    "answer_relevancy": 0.6455
   },
   "Penyalahgunaan Jabatan": {
-    "faithfulness": 0.8834,
-    "answer_relevancy": 0.6792
+    "faithfulness": 0.8445,
+    "answer_relevancy": 0.7737
   },
   "Penyebaran Konten Illegal": {
-    "faithfulness": 0.8214,
-    "answer_relevancy": 0.2925
+    "faithfulness": 0.8898,
+    "answer_relevancy": 0.7032
   },
   "Produk Ilegal (Narkotika)": {
-    "faithfulness": 0.7132,
-    "answer_relevancy": 0.3332
+    "faithfulness": 0.937,
+    "answer_relevancy": 0.6684
   },
   "Bahan Berbahaya": {
-    "faithfulness": 0.7696,
-    "answer_relevancy": 0.6264
+    "faithfulness": 0.9161,
+    "answer_relevancy": 0.708
   },
   "Ujaran Kebencian": {
-    "faithfulness": 0.931,
-    "answer_relevancy": 0.5903
+    "faithfulness": 0.8817,
+    "answer_relevancy": 0.6779
   },
   "Pencurian": {
-    "faithfulness": 0.9135,
-    "answer_relevancy": 0.6428
+    "faithfulness": 0.9077,
+    "answer_relevancy": 0.6329
   },
   "Penipuan/Curang": {
-    "faithfulness": 0.8827,
-    "answer_relevancy": 0.4574
+    "faithfulness": 0.8391,
+    "answer_relevancy": 0.4995
   },
   "Ancaman/Pemerasan": {
-    "faithfulness": 0.7426,
-    "answer_relevancy": 0.3734
+    "faithfulness": 0.9383,
+    "answer_relevancy": 0.5687
   },
   "Lainnya": {
-    "faithfulness": 0.9547,
-    "answer_relevancy": 0.533
+    "faithfulness": 0.8317,
+    "answer_relevancy": 0.721
   }
 }

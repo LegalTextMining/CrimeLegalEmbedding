@@ -1,15 +1,15 @@
 category,n_queries,n_valid,faithfulness,answer_relevancy
-OVERALL,200,200,0.8516,0.5342
-"Korupsi, Gratifikasi, Suap",15,15,0.9356,0.6785
-Pembunuhan,15,15,0.7969,0.5021
-Penganiayaan,15,15,0.8591,0.6406
-Penghinaan/Pencemaran Nama Baik,15,15,0.8673,0.5947
-Penyalahgunaan Jabatan,15,15,0.8834,0.6792
-Penyebaran Konten Illegal,15,15,0.8214,0.2925
-Produk Ilegal (Narkotika),15,15,0.7132,0.3332
-Bahan Berbahaya,15,15,0.7696,0.6264
-Ujaran Kebencian,15,15,0.931,0.5903
-Pencurian,15,15,0.9135,0.6428
-Penipuan/Curang,15,15,0.8827,0.4574
-Ancaman/Pemerasan,15,15,0.7426,0.3734
-Lainnya,20,20,0.9547,0.533
+OVERALL,200,200,0.8642,0.6566
+"Korupsi, Gratifikasi, Suap",15,15,0.9463,0.619
+Pembunuhan,15,15,0.9278,0.6944
+Penganiayaan,15,15,0.7104,0.6234
+Penghinaan/Pencemaran Nama Baik,15,15,0.6643,0.6455
+Penyalahgunaan Jabatan,15,15,0.8445,0.7737
+Penyebaran Konten Illegal,15,15,0.8898,0.7032
+Produk Ilegal (Narkotika),15,15,0.937,0.6684
+Bahan Berbahaya,15,15,0.9161,0.708
+Ujaran Kebencian,15,15,0.8817,0.6779
+Pencurian,15,15,0.9077,0.6329
+Penipuan/Curang,15,15,0.8391,0.4995
+Ancaman/Pemerasan,15,15,0.9383,0.5687
+Lainnya,20,20,0.8317,0.721
